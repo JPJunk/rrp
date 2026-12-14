@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+venv311/
+.venv/
+env/
+
+# Simulation snapshots & generated outputs
+*.pkl
+*.csv
+*.png
+*.mp4
+*.html
+
+# Generated directories
+rrp_raw_steps/
+rrp_raw_steps_v2/
+rrp_sweep_results/
+output/
+
+# LaTeX build artifacts (if compiling manuscript locally)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

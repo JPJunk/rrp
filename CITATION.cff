@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or reference the Relational Reaction Principle framework, please cite both the software repository and the accompanying preprint below."
+title: "RRP_Codes: Relational Reaction Principle Simulation and Analysis Suite"
+version: 1.0.0
+date-released: 2026-12-14
+license: Apache-2.0
+repository-code: "https://github.com"
+authors:
+  - family-names: "Jungman"
+    given-names: "Juha Petteri"
+keywords:
+  - "relational reaction principle"
+  - "causal sets"
+  - "emergent geometry"
+  - "adaptive networks"
+  - "finite information accessibility"
+  - "Myrheim-Meyer dimension"
+  - "complex systems"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Jungman"
+      given-names: "Juha Petteri"
+  title: "The Relational Reaction Principle: Emergent Structure and Distributed Memory Under Finite Information Accessibility"
+  year: 2026
+  month: 12
+  journal: "arXiv preprint"
