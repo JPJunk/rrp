@@ -129,7 +129,7 @@ If you use this software or build upon the Relational Reaction Principle framewo
   version   = {1.0.0},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25190754},
+  doi       = {10.5281/zenodo.25191603},
   url       = {https://doi.org}
 }
 
