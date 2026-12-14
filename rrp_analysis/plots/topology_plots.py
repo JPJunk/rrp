@@ -223,7 +223,7 @@ def plot_hub_scaling() -> None:
     ax1.set_xlabel("System Size / Node Count ($N$)")
     ax1.set_ylabel("Maximum Node Degree ($k_{\\max}$)")
     ax1.set_title("Hub Scaling $k_{\\max}(N)$ — Linear Scale")
-    ax1.legend(loc="upper left", fontsize=11)
+    ax1.legend(loc="upper left", fontsize=12)
     ax1.grid(True, linestyle=":", alpha=0.6)
 
     # Panel 2: Log-log scale
@@ -251,7 +251,7 @@ def plot_hub_scaling() -> None:
     ax2.set_xlabel("System Size $\\log(N)$")
     ax2.set_ylabel("Maximum Degree $\\log(k_{\\max})$")
     ax2.set_title("Hub Scaling $k_{\\max}(N)$ — Log-Log Scale")
-    ax2.legend(loc="upper left", fontsize=11)
+    ax2.legend(loc="upper left", fontsize=12)
     ax2.grid(True, which="both", linestyle=":", alpha=0.5)
 
     _save_figure("hub_scaling.png")

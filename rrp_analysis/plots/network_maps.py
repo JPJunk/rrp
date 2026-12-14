@@ -172,7 +172,7 @@ def scale_node_sizes(
     values_dict: dict[int, float],
     metric: SizeMetric,
     min_px: float = 6.0,
-    max_px: float = 260.0,
+    max_px: float = 120.0,
 ) -> np.ndarray:
     """
     Harmonized non-linear node area scaling across all four metrics so every map
@@ -593,12 +593,12 @@ def plot_information_flow_fractal(
     )
 
     cbar_e = fig.colorbar(sm_edges, ax=ax, fraction=0.03, pad=0.02, location="right")
-    cbar_e.set_label(r"Causal Edge Flux $\log(1 + |\Phi_{u \to v}|)$", color=pal["fg"], fontsize=11.5)
+    cbar_e.set_label(r"Causal Edge Flux $\log(1 + |\Phi_{u \to v}|)$", color=pal["fg"], fontsize=12.5)
     cbar_e.ax.yaxis.set_tick_params(color=pal["fg"], labelcolor=pal["fg"])
     cbar_e.outline.set_edgecolor(pal["spine"])
 
     cbar_n = fig.colorbar(nodes_artist, ax=ax, fraction=0.03, pad=0.06, location="left")
-    cbar_n.set_label(r"Node Role: Sink ($-$) $\longleftrightarrow$ Source ($+$)", color=pal["fg"], fontsize=11.5)
+    cbar_n.set_label(r"Node Role: Sink ($-$) $\longleftrightarrow$ Source ($+$)", color=pal["fg"], fontsize=12.5)
     cbar_n.ax.yaxis.set_tick_params(color=pal["fg"], labelcolor=pal["fg"])
     cbar_n.outline.set_edgecolor(pal["spine"])
 

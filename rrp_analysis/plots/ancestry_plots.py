@@ -464,7 +464,7 @@ def plot_recursive_ancestry_closure() -> None:
 
     plt.tight_layout()
     PLOT_DIR.mkdir(parents=True, exist_ok=True)
-    out_file = PLOT_DIR / "memory_merger_distributions.png"
+    out_file = PLOT_DIR / "recursive_ancestry_closure.png"
     plt.savefig(out_file, dpi=300)
     plt.close()
     print(f"Saved: {out_file}")    

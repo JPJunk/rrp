@@ -1,6 +1,7 @@
 # Relational Reaction Principle (RRP) — Simulation & Analysis Suite
 
-[![DOI](https://zenodo.org)](https://doi.org)
+[![Paper DOI](https://shields.io)](https://doi.org)
+[![Code DOI](https://zenodo.org)](https://doi.org)
 [![License](https://shields.io)](https://opensource.org)
 
 Reference implementation and post-processing pipeline accompanying the manuscript:  
@@ -126,10 +127,19 @@ If you use this software or build upon the Relational Reaction Principle framewo
 @software{jungman2026rrp_code,
   author    = {Jungman, Juha Petteri},
   title     = {{RRP\_Codes}: Relational Reaction Principle Simulation and Analysis Suite},
-  version   = {1.0.0},
+  version   = {1.0.1},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.25191603},
+  url       = {https://doi.org}
+}
+
+@misc{jungman2026rrp,
+  author       = {Jungman, Juha Petteri},
+  title        = {The Relational Reaction Principle: Emergent Structure and Distributed Memory Under Finite Information Accessibility},
+  year         = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25206953},
   url       = {https://doi.org}
 }
 
