@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software or reference the Relational Reaction Principle framework, please cite both the software repository and the accompanying preprint below."
-title: "RRP_Codes: Relational Reaction Principle Simulation and Analysis Suite"
+title: "rrp: Relational Reaction Principle Simulation and Analysis Suite"
 version: 1.0.0
+doi: "10.5281/zenodo.25190754"
 date-released: 2026-12-14
 license: Apache-2.0
 repository-code: "https://github.com"

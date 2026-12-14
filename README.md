@@ -1,5 +1,8 @@
 # Relational Reaction Principle (RRP) — Simulation & Analysis Suite
 
+[![DOI](https://zenodo.org)](https://doi.org)
+[![License](https://shields.io)](https://opensource.org)
+
 Reference implementation and post-processing pipeline accompanying the manuscript:  
 **"The Relational Reaction Principle: Emergent Structure and Distributed Memory Under Finite Information Accessibility"**  
 *Author: Juha Petteri Jungman*
@@ -20,7 +23,7 @@ The **Relational Reaction Principle (RRP)** models an asynchronous, background-f
 ## Repository Structure
 
 ```text
-RRP_Codes/
+rrp/
 ├── README.md                  # Documentation and user guide
 ├── requirements.txt           # Python dependencies
 ├── RRN_V1.py                  # Core simulation engine & parameter-sweep runner
@@ -48,8 +51,8 @@ Tested on **Python 3.11** (Windows 11 Pro).
 
 1. **Clone the repository and create a virtual environment:**
    ```powershell
-   git clone https://github.com<your-username>/RRP_Codes.git
-   cd RRP_Codes
+   git clone https://github.com/JPJunk/rrp.git
+   cd rrp
    python -m venv venv311 (py -3.11 -m venv venv311)
    .\venv311\Scripts\Activate.ps1
    ```
@@ -117,9 +120,19 @@ python -c "from plots.network_maps import render_interactive_3d_network; render_
 
 ## Citation
 
-If you use this code or build upon the Relational Reaction Principle framework, please cite:
+If you use this software or build upon the Relational Reaction Principle framework, please cite both the archived software release and the accompanying manuscript:
 
 ```bibtex
+@software{jungman2026rrp_code,
+  author    = {Jungman, Juha Petteri},
+  title     = {{RRP\_Codes}: Relational Reaction Principle Simulation and Analysis Suite},
+  version   = {1.0.0},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25190754},
+  url       = {https://doi.org}
+}
+
 @misc{jungman2026rrp,
   author       = {Jungman, Juha Petteri},
   title        = {The Relational Reaction Principle: Emergent Structure and Distributed Memory Under Finite Information Accessibility},

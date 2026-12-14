@@ -7,8 +7,9 @@ dynamical network of relational units interacting under finite information acces
 Core Mechanisms:
   - Spatial Causal Walls: Units only interact across active links (w_ij > w_min) and
     read neighbor states exclusively through their recorded causal past ledgers.
-  - Metrical Thermostat: Local relational load L_i dilates proper-time intervals
-    (Delta_tau_i = 1 + max(0, L_i)), throttling updates in dense, phase-aligned hubs.
+  - Metrical Thermostat: High relational load L_i slows local clock rates
+    (R_i = [1 + max(0, L_i)]^-1) and stretches effective inter-update intervals
+    (Delta_tau_i = 1 / R_i = 1 + max(0, L_i)), throttling dense, phase-aligned hubs.
   - Temporal Causal Walls: Historical ledger weights decay exponentially with
     dilated proper time (exp(-gamma_decay * Delta_tau_i)) and prune below S_min.
   - Boundary Proliferation: Low-tension units (L_i < L_crit) nucleate new units
