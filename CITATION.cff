@@ -1,10 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this software or reference the Relational Reaction Principle framework, please cite both the software repository and the accompanying preprint below."
 title: "rrp: Relational Reaction Principle Simulation and Analysis Suite"
-version: 1.0.0
-code-doi: "10.5281/zenodo.25191603"
-paper-doi: "10.5281/zenodo.25206953"
-date-released: 2026-12-14
+version: 1.0.3
+doi: "10.5281/zenodo.25190753"
+date-released: 2026-12-18
 license: Apache-2.0
 repository-code: "https://github.com"
 authors:
@@ -24,6 +23,7 @@ preferred-citation:
     - family-names: "Jungman"
       given-names: "Juha Petteri"
   title: "The Relational Reaction Principle: Emergent Structure and Distributed Memory Under Finite Information Accessibility"
+  doi: "10.5281/zenodo.25191938"
   year: 2026
   month: 12
   journal: "arXiv preprint"

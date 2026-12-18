@@ -123,27 +123,31 @@ python -c "from plots.network_maps import render_interactive_3d_network; render_
 
 If you use this software or build upon the Relational Reaction Principle framework, please cite both the archived software release and the accompanying manuscript:
 
+## Citation
+
+If you use this software or build upon the Relational Reaction Principle framework, please cite both the archived software release and the accompanying manuscript:
+
 ```bibtex
 @software{jungman2026rrp_code,
   author    = {Jungman, Juha Petteri},
   title     = {{RRP\_Codes}: Relational Reaction Principle Simulation and Analysis Suite},
-  version   = {1.0.1},
+  version   = {1.0.3},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25191603},
+  doi       = {10.5281/zenodo.25190753},
   url       = {https://doi.org}
 }
 
-@misc{jungman2026rrp,
-  author       = {Jungman, Juha Petteri},
-  title        = {The Relational Reaction Principle: Emergent Structure and Distributed Memory Under Finite Information Accessibility},
-  year         = {2026},
+@misc{jungman2026rrp_zenodo,
+  author    = {Jungman, Juha Petteri},
+  title     = {The Relational Reaction Principle: Emergent Structure and Distributed Memory Under Finite Information Accessibility},
+  year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25206953},
+  doi       = {10.5281/zenodo.25191938},
   url       = {https://doi.org}
 }
 
-@misc{jungman2026rrp,
+@misc{jungman2026rrp_arxiv,
   author       = {Jungman, Juha Petteri},
   title        = {The Relational Reaction Principle: Emergent Structure and Distributed Memory Under Finite Information Accessibility},
   year         = {2026},
