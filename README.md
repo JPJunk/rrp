@@ -143,7 +143,7 @@ If you use this software or build upon the Relational Reaction Principle framewo
   title     = {The Relational Reaction Principle: Emergent Structure and Distributed Memory Under Finite Information Accessibility},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25191938},
+  doi       = {10.5281/zenodo.25378173},
   url       = {https://doi.org}
 }
 
